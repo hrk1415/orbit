@@ -272,7 +272,17 @@ export default function App() {
 
         <footer className="footnote">
           <span>Telemetry from wheretheiss.at, sealed server-side by the Primus zkTLS attestor.</span>
-          <span>{data ? `Snapshot cached ${new Date(data.cachedAt).toLocaleTimeString()}` : ""}</span>
+          <span>
+            Developer: <strong>Hasinur</strong> · X:{" "}
+            <a href="https://x.com/hasinur1995" target="_blank" rel="noreferrer noopener">
+              @hasinur1995
+            </a>{" "}
+            · GitHub:{" "}
+            <a href="https://github.com/hrk1415" target="_blank" rel="noreferrer noopener">
+              github.com/hrk1415
+            </a>
+            {data ? ` · Cached ${new Date(data.cachedAt).toLocaleTimeString()}` : ""}
+          </span>
         </footer>
       </main>
     </div>
